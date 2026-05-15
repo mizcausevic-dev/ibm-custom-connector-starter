@@ -34,3 +34,4 @@ build/
 
 ### Local run logs ###
 .tmp-*.log
+screenshots/*.log
