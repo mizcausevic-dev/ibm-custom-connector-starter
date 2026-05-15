@@ -1,0 +1,17 @@
+<assembly xmlns="http://maven.apache.org/ASSEMBLY/2.1.1">
+  <id>connector-bundle</id>
+  <formats>
+    <format>zip</format>
+  </formats>
+  <includeBaseDirectory>true</includeBaseDirectory>
+  <fileSets>
+    <fileSet>
+      <directory>${project.build.outputDirectory}</directory>
+      <outputDirectory>/runtime</outputDirectory>
+    </fileSet>
+    <fileSet>
+      <directory>descriptor</directory>
+      <outputDirectory>/descriptor</outputDirectory>
+    </fileSet>
+  </fileSets>
+</assembly>

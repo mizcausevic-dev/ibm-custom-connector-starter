@@ -1,0 +1,16 @@
+{
+  "connectorId": "account-lookup-starter",
+  "displayName": "Account Lookup Starter",
+  "category": "Custom Connectors",
+  "baseUrl": "https://api.example.com",
+  "auth": {
+    "type": "oauth2ClientCredentials",
+    "clientIdProperty": "clientId",
+    "clientSecretProperty": "clientSecret"
+  },
+  "operations": [
+    "lookupAccount",
+    "searchAccounts",
+    "upsertAccountNote"
+  ]
+}
